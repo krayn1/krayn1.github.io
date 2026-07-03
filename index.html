@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kray Nguyen — Automation & Full-Stack Engineer</title>
+<meta name="description" content="QA automation, full-stack development, and workflow/API automation for fintech-adjacent SaaS. Playwright, TypeScript, Node.js." />
+<style>
+  :root {
+    --ink: #0f172a;
+    --sub: #475569;
+    --line: #e2e8f0;
+    --bg: #ffffff;
+    --panel: #f8fafc;
+    --accent: #2563eb;
+    --accent-ink: #1e40af;
+    --green: #16a34a;
+    --amber: #b45309;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.55;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+  header.hero { padding: 88px 0 56px; border-bottom: 1px solid var(--line); }
+  .eyebrow { color: var(--accent); font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; font-size: 13px; margin-bottom: 14px; }
+  h1 { font-size: 38px; line-height: 1.2; margin: 0 0 16px; }
+  .lede { font-size: 18px; color: var(--sub); max-width: 620px; margin: 0 0 28px; }
+  .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 11px 20px; border-radius: 8px; font-weight: 600; font-size: 14px; text-decoration: none; }
+  .btn-primary { background: var(--ink); color: #fff; }
+  .btn-secondary { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+  section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 22px; margin: 0 0 28px; }
+  .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .service { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
+  .service h3 { font-size: 16px; margin: 0 0 8px; }
+  .service p { font-size: 14px; color: var(--sub); margin: 0; }
+  .service .rate { font-size: 13px; color: var(--accent-ink); font-weight: 600; margin-top: 10px; }
+  .project-card { border: 1px solid var(--line); border-radius: 12px; padding: 28px; background: var(--panel); }
+  .project-card h3 { font-size: 20px; margin: 0 0 6px; }
+  .project-card .tagline { color: var(--sub); font-size: 15px; margin-bottom: 18px; }
+  .impact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 20px 0; }
+  .impact { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 14px; }
+  .impact .num { font-size: 20px; font-weight: 700; color: var(--accent-ink); }
+  .impact .label { font-size: 12.5px; color: var(--sub); margin-top: 2px; }
+  .tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+  .tag { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 12.5px; color: var(--sub); }
+  .links { display: flex; gap: 16px; margin-top: 18px; font-size: 14px; }
+  .links a { color: var(--accent-ink); font-weight: 600; text-decoration: none; }
+  .links a:hover { text-decoration: underline; }
+  .about p { color: var(--sub); font-size: 15.5px; }
+  .stack-grid { display: flex; flex-wrap: wrap; gap: 10px; }
+  .stack-tag { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; font-size: 13.5px; }
+  footer { padding: 48px 0 80px; text-align: center; color: var(--sub); font-size: 14px; }
+  @media (max-width: 640px) {
+    .services, .impact-grid { grid-template-columns: 1fr; }
+    h1 { font-size: 30px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Automation &amp; Full-Stack Engineer</div>
+    <h1>I build the app, then break it on purpose — before your customers do.</h1>
+    <p class="lede">
+      QA automation, full-stack development, and API/workflow automation for
+      SaaS and fintech-adjacent products. Playwright, TypeScript, Node.js,
+      and CI/CD pipelines that catch real bugs before they cost real money.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:kraynguyen1@gmail.com">Get in touch</a>
+      <a class="btn btn-secondary" href="#project">See the flagship project</a>
+      <a class="btn btn-secondary" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What I do</h2>
+    <div class="services">
+      <div class="service">
+        <h3>QA Automation Engineering</h3>
+        <p>End-to-end and API test suites (Playwright/TypeScript) with CI/CD, Page Object architecture, and bug reports written for humans, not just stack traces.</p>
+        <div class="rate">Typical range: $50–85/hr</div>
+      </div>
+      <div class="service">
+        <h3>Full-Stack Development</h3>
+        <p>Node.js/Express backends, React/vanilla-JS frontends, REST APIs — built by someone who also knows how to test them properly.</p>
+        <div class="rate">Typical range: $55–90/hr</div>
+      </div>
+      <div class="service">
+        <h3>API &amp; Workflow Automation</h3>
+        <p>Integrations, scripted automations, and CI/CD pipelines that remove manual, error-prone steps from a team's process.</p>
+        <div class="rate">Typical range: $45–75/hr</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="project">
+  <div class="wrap">
+    <h2>Flagship project</h2>
+    <div class="project-card">
+      <h3>InvoiceFlow — E2E Test Automation Showcase</h3>
+      <div class="tagline">A B2B subscription-billing platform, built end-to-end (app + Playwright/TypeScript test suite) — including three real bugs the suite caught before they shipped.</div>
+
+      <div class="impact-grid">
+        <div class="impact">
+          <div class="num">3 bugs</div>
+          <div class="label">found &amp; fixed — proration, tax, duplicate invoicing</div>
+        </div>
+        <div class="impact">
+          <div class="num">9.6%</div>
+          <div class="label">tax overcharge caught before it reached a customer</div>
+        </div>
+        <div class="impact">
+          <div class="num">3 browsers</div>
+          <div class="label">Chromium, Firefox, WebKit — all in CI on every push</div>
+        </div>
+      </div>
+
+      <p style="color:var(--sub); font-size:14.5px;">
+        The git history shows the actual workflow: app scaffolded, test suite
+        added (red against real bugs), then the app fixed (green). Full
+        write-up with dollar-impact framing in <code>BUGS_FOUND.md</code>.
+      </p>
+
+      <div class="tag-row">
+        <span class="tag">Playwright</span>
+        <span class="tag">TypeScript</span>
+        <span class="tag">Node.js / Express</span>
+        <span class="tag">GitHub Actions CI</span>
+        <span class="tag">Page Object Model</span>
+        <span class="tag">API Testing</span>
+      </div>
+
+      <div class="links">
+        <a href="#" target="_blank" rel="noopener">View on GitHub →</a>
+        <a href="#">Read the bug report →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p>
+      I'm a QA automation engineer with a full-stack development background,
+      currently working in fintech. I've spent my career on both sides of the
+      build — writing the features and writing the tests that catch what
+      breaks them — which is why I test like a developer and build like
+      someone who knows exactly how things fail in production.
+    </p>
+    <p>
+      Outside of my day job, I take on freelance and contract work across QA
+      automation, full-stack development, and API/workflow automation —
+      wherever the problem is "something breaks silently and it's costing
+      you," I'm interested.
+    </p>
+    <h2 style="margin-top:36px;">Tech stack</h2>
+    <div class="stack-grid">
+      <span class="stack-tag">Playwright</span>
+      <span class="stack-tag">Cypress</span>
+      <span class="stack-tag">TypeScript / JavaScript</span>
+      <span class="stack-tag">Node.js / Express</span>
+      <span class="stack-tag">React</span>
+      <span class="stack-tag">REST APIs</span>
+      <span class="stack-tag">GitHub Actions</span>
+      <span class="stack-tag">Docker</span>
+      <span class="stack-tag">PostgreSQL</span>
+      <span class="stack-tag">n8n / Make.com</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Open to freelance &amp; contract work.</p>
+    <p><a href="mailto:kraynguyen1@gmail.com" style="color:var(--accent-ink); font-weight:600;">kraynguyen1@gmail.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
