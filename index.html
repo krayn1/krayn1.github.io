@@ -3,15 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Kray Nguyen — QA Automation & CRM/RevOps Systems</title>
-<meta name="description" content="QA automation engineer with a full-stack background. CRM/business-process automation (GoHighLevel, HubSpot, Zoho, Zapier/Make/n8n), QA automation, and requirements/UAT for SaaS and fintech-adjacent businesses." />
-<meta property="og:title" content="Kray Nguyen — QA Automation & CRM/RevOps Systems" />
-<meta property="og:description" content="I build the automation and the regression suite that proves it holds up — before your customers find the bugs." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://krayn1.github.io/" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>Kray Nguyen — QA automation & CRM systems</title>
+<meta name="description" content="QA automation engineer with a full-stack background. CRM automation (GoHighLevel, HubSpot, Zoho, Zapier/Make/n8n), QA automation, and full-stack development." />
 <style>
   :root {
     --ink: #0f172a;
@@ -21,167 +14,79 @@
     --panel: #f8fafc;
     --accent: #2563eb;
     --accent-ink: #1e40af;
-    --accent-soft: #eff6ff;
-    --violet: #7c3aed;
-    --green: #16a34a;
-    --amber: #b45309;
-    --red: #dc2626;
-    --shadow: 0 1px 2px rgba(15,23,42,.04), 0 8px 24px rgba(15,23,42,.06);
-    --shadow-lg: 0 4px 12px rgba(15,23,42,.06), 0 20px 48px rgba(15,23,42,.10);
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
   body {
     margin: 0;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     color: var(--ink);
     background: var(--bg);
     line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
   }
-  .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
-  a { color: inherit; }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+  a { color: var(--accent-ink); }
 
-  /* Nav */
-  nav.topnav {
-    position: sticky; top: 0; z-index: 50;
-    background: rgba(255,255,255,.82);
-    backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--line);
-  }
-  nav.topnav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; max-width: 960px; }
-  .brand { font-weight: 800; font-size: 15px; letter-spacing: -0.01em; text-decoration: none; }
-  .brand span { color: var(--accent); }
-  .nav-links { display: flex; align-items: center; gap: 28px; }
-  .nav-links a { font-size: 14px; font-weight: 500; color: var(--sub); text-decoration: none; }
+  nav.topnav { border-bottom: 1px solid var(--line); }
+  nav.topnav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; max-width: 860px; }
+  .brand { font-weight: 700; font-size: 15px; text-decoration: none; color: var(--ink); }
+  .nav-links { display: flex; align-items: center; gap: 24px; }
+  .nav-links a { font-size: 14px; color: var(--sub); text-decoration: none; }
   .nav-links a:hover { color: var(--ink); }
-  .nav-links .btn { color: #fff; }
 
-  /* Buttons */
-  .btn { display: inline-flex; align-items: center; gap: 6px; padding: 11px 20px; border-radius: 8px; font-weight: 600; font-size: 14px; text-decoration: none; border: 1px solid transparent; transition: transform .15s ease, box-shadow .15s ease, background .15s ease; }
+  .btn { display: inline-block; padding: 10px 18px; border-radius: 6px; font-weight: 600; font-size: 14px; text-decoration: none; }
   .btn-primary { background: var(--ink); color: #fff; }
-  .btn-primary:hover { background: #1e293b; transform: translateY(-1px); box-shadow: var(--shadow); }
-  .btn-secondary { background: #fff; color: var(--ink); border-color: var(--line); }
-  .btn-secondary:hover { border-color: var(--ink); transform: translateY(-1px); }
-  .btn-sm { padding: 8px 14px; font-size: 13px; }
+  .btn-secondary { background: #fff; color: var(--ink); border: 1px solid var(--line); }
 
-  /* Hero */
-  header.hero {
-    position: relative;
-    padding: 96px 0 64px;
-    overflow: hidden;
-    isolation: isolate;
-  }
-  header.hero::before {
-    content: '';
-    position: absolute; inset: -20% -10% auto -10%; height: 620px; z-index: -1;
-    background:
-      radial-gradient(480px 320px at 15% 10%, rgba(37,99,235,.16), transparent 65%),
-      radial-gradient(420px 300px at 85% 0%, rgba(124,58,237,.14), transparent 60%),
-      radial-gradient(600px 400px at 50% 100%, rgba(37,99,235,.06), transparent 70%);
-  }
-  .pill {
-    display: inline-flex; align-items: center; gap: 8px;
-    background: var(--accent-soft); color: var(--accent-ink);
-    border: 1px solid #dbeafe; border-radius: 999px;
-    padding: 6px 14px; font-size: 12.5px; font-weight: 600;
-    margin-bottom: 22px;
-  }
-  .pill .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 3px rgba(22,163,74,.18); }
-  h1 { font-size: 42px; line-height: 1.2; margin: 0 0 18px; letter-spacing: -0.01em; font-weight: 800; max-width: 760px; }
-  .lede { font-size: 18px; color: var(--sub); max-width: 600px; margin: 0 0 32px; }
-  .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 44px; }
+  header.hero { padding: 72px 0 48px; }
+  h1 { font-size: 30px; line-height: 1.35; margin: 0 0 16px; max-width: 620px; }
+  .lede { font-size: 16.5px; color: var(--sub); max-width: 580px; margin: 0 0 28px; }
+  .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
 
-  .stat-strip { display: flex; gap: 0; border-top: 1px solid var(--line); padding-top: 28px; flex-wrap: wrap; }
-  .stat { flex: 1; min-width: 160px; padding-right: 24px; }
-  .stat .num { font-size: 26px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; }
-  .stat .label { font-size: 13px; color: var(--sub); margin-top: 2px; }
+  section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 21px; margin: 0 0 8px; }
+  .section-sub { color: var(--sub); font-size: 14.5px; margin: 0 0 28px; max-width: 560px; }
 
-  /* Sections */
-  section { padding: 72px 0; border-bottom: 1px solid var(--line); }
-  .eyebrow { color: var(--accent); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; font-size: 12.5px; margin-bottom: 10px; }
-  h2 { font-size: 26px; margin: 0 0 8px; letter-spacing: -0.01em; }
-  .section-sub { color: var(--sub); font-size: 15px; margin: 0 0 36px; max-width: 560px; }
-
-  .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
-  .reveal.in { opacity: 1; transform: translateY(0); }
-
-  /* Services */
-  .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .service { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 24px; transition: box-shadow .2s ease, transform .2s ease; }
-  .service:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
-  .service .icon { width: 38px; height: 38px; border-radius: 10px; background: var(--accent-soft); color: var(--accent-ink); display: flex; align-items: center; justify-content: center; font-size: 18px; margin-bottom: 14px; }
-  .service h3 { font-size: 16px; margin: 0 0 8px; }
+  .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .service { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 20px; }
+  .service h3 { font-size: 15.5px; margin: 0 0 8px; }
   .service p { font-size: 14px; color: var(--sub); margin: 0; }
-  .service .rate { font-size: 13px; color: var(--accent-ink); font-weight: 700; margin-top: 14px; }
+  .service .rate { font-size: 13px; color: var(--accent-ink); font-weight: 600; margin-top: 12px; }
 
-  /* Projects */
-  .project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-  .project-card { border: 1px solid var(--line); border-radius: 16px; padding: 28px; background: var(--panel); box-shadow: var(--shadow); display: flex; flex-direction: column; transition: transform .2s ease, box-shadow .2s ease; }
-  .project-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
-  .project-card .accent-bar { height: 4px; width: 44px; border-radius: 999px; margin-bottom: 18px; }
-  .project-card.leadflow .accent-bar { background: linear-gradient(90deg, var(--violet), var(--accent)); }
-  .project-card.invoiceflow .accent-bar { background: linear-gradient(90deg, var(--accent), var(--green)); }
-  .project-card h3 { font-size: 19px; margin: 0 0 6px; }
-  .project-card .tagline { color: var(--sub); font-size: 14px; margin-bottom: 16px; }
-  .project-intro { font-size: 13.5px; color: var(--sub); margin-bottom: 18px; flex-grow: 1; }
-  .impact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 16px 0; }
-  .impact { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 12px 10px; }
-  .impact .num { font-size: 17px; font-weight: 800; color: var(--accent-ink); }
-  .impact .label { font-size: 11.5px; color: var(--sub); margin-top: 2px; line-height: 1.35; }
-  .tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
-  .tag { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 12px; color: var(--sub); }
-  .links { display: flex; gap: 16px; margin-top: auto; padding-top: 14px; font-size: 13.5px; }
-  .links a { color: var(--accent-ink); font-weight: 600; text-decoration: none; }
+  .project { border: 1px solid var(--line); border-radius: 10px; padding: 24px; margin-bottom: 20px; }
+  .project:last-child { margin-bottom: 0; }
+  .project h3 { font-size: 18px; margin: 0 0 4px; }
+  .project .tagline { color: var(--sub); font-size: 14.5px; margin-bottom: 14px; }
+  .project p { font-size: 14px; color: var(--sub); }
+  .project ul { margin: 12px 0; padding-left: 20px; font-size: 14px; color: var(--sub); }
+  .project ul li { margin-bottom: 4px; }
+  .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0; }
+  .tag { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 3px 9px; font-size: 12px; color: var(--sub); }
+  .links { display: flex; gap: 16px; margin-top: 14px; font-size: 14px; }
+  .links a { font-weight: 600; text-decoration: none; }
   .links a:hover { text-decoration: underline; }
-  .note-line { color: var(--sub); font-size: 13px; margin: 12px 0 0; }
-  .note-line code { background: #fff; border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; font-size: 12px; }
 
-  /* Experience timeline */
-  .timeline { position: relative; padding-left: 28px; }
-  .timeline::before { content: ''; position: absolute; left: 5px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
-  .tl-item { position: relative; padding-bottom: 32px; }
+  .timeline { position: relative; padding-left: 22px; }
+  .timeline::before { content: ''; position: absolute; left: 4px; top: 4px; bottom: 4px; width: 1px; background: var(--line); }
+  .tl-item { position: relative; padding-bottom: 24px; }
   .tl-item:last-child { padding-bottom: 0; }
-  .tl-item::before { content: ''; position: absolute; left: -28px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
-  .tl-item.current::before { background: var(--green); box-shadow: 0 0 0 4px #dcfce7; }
-  .tl-when { font-size: 12.5px; font-weight: 700; color: var(--accent-ink); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 4px; }
-  .tl-role { font-size: 16px; font-weight: 700; margin-bottom: 3px; }
-  .tl-role .co { color: var(--sub); font-weight: 500; }
+  .tl-item::before { content: ''; position: absolute; left: -22px; top: 5px; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
+  .tl-when { font-size: 13px; font-weight: 600; color: var(--sub); margin-bottom: 3px; }
+  .tl-role { font-size: 15px; font-weight: 600; margin-bottom: 3px; }
+  .tl-role .co { color: var(--sub); font-weight: 400; }
   .tl-detail { font-size: 13.5px; color: var(--sub); }
 
-  /* About */
-  .about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: start; }
-  .about p { color: var(--sub); font-size: 15px; }
-  .stack-group { margin-bottom: 22px; }
-  .stack-group:last-child { margin-bottom: 0; }
-  .stack-group h4 { font-size: 12.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--sub); margin: 0 0 10px; font-weight: 700; }
-  .stack-grid { display: flex; flex-wrap: wrap; gap: 8px; }
-  .stack-tag { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; font-size: 13px; font-weight: 500; }
+  .about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: start; }
+  .about p { color: var(--sub); font-size: 14.5px; }
+  .stack-group { margin-bottom: 16px; font-size: 13.5px; }
+  .stack-group b { display: block; margin-bottom: 3px; }
+  .stack-group span { color: var(--sub); }
 
-  /* Closing CTA */
-  .cta-band {
-    border-radius: 20px;
-    background: linear-gradient(135deg, var(--ink), #1e293b 60%, #312e81);
-    color: #fff;
-    padding: 56px 40px;
-    text-align: center;
-  }
-  .cta-band h2 { color: #fff; font-size: 28px; }
-  .cta-band p { color: #cbd5e1; font-size: 15.5px; max-width: 480px; margin: 0 auto 28px; }
-  .cta-band .btn-primary { background: #fff; color: var(--ink); }
-  .cta-band .btn-primary:hover { background: #f1f5f9; }
-  .cta-band .btn-secondary { background: transparent; color: #fff; border-color: rgba(255,255,255,.25); }
-  .cta-band .btn-secondary:hover { border-color: #fff; }
+  footer { padding: 40px 0 64px; color: var(--sub); font-size: 14px; }
+  footer a { font-weight: 600; }
 
-  footer { padding: 40px 0 64px; text-align: center; color: var(--sub); font-size: 13.5px; }
-
-  @media (max-width: 760px) {
-    .services, .project-grid, .about-grid { grid-template-columns: 1fr; }
-    .impact-grid { grid-template-columns: repeat(3, 1fr); }
-    h1 { font-size: 32px; }
-    .nav-links a:not(.btn) { display: none; }
-    .stat-strip { gap: 18px; }
-    .cta-band { padding: 40px 24px; }
+  @media (max-width: 700px) {
+    .services, .about-grid { grid-template-columns: 1fr; }
+    .nav-links a:not(.btn-link) { display: none; }
   }
 </style>
 </head>
@@ -189,64 +94,52 @@
 
 <nav class="topnav">
   <div class="wrap">
-    <a class="brand" href="#top">Kray Nguyen<span>.</span></a>
+    <a class="brand" href="#top">Kray Nguyen</a>
     <div class="nav-links">
       <a href="#work">Work</a>
-      <a href="#services">Services</a>
       <a href="#experience">Experience</a>
       <a href="#about">About</a>
-      <a class="btn btn-primary btn-sm" href="mailto:kraynguyen1@gmail.com">Get in touch</a>
+      <a href="mailto:kraynguyen1@gmail.com">Email me</a>
     </div>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap">
-    <div class="pill"><span class="dot"></span> Open to freelance &amp; contract work</div>
-    <h1>I bridge what your business needs and what your systems actually do — then make sure it holds up.</h1>
+    <h1>QA automation engineer with a full-stack background.</h1>
     <p class="lede">
-      CRM and business-process automation (GoHighLevel, HubSpot, Zoho,
-      Zapier/Make/n8n), requirements and QA process work, and full-stack
-      development for SaaS and fintech-adjacent businesses. I've shipped
-      code as a software engineer and broken it as a QA/SDET — "what
-      happens when this breaks" is second nature.
+      I've shipped features as a software engineer and spent the last
+      couple of years testing other people's — currently doing QA and
+      business analytics at a fintech company. Freelance and contract
+      work: CRM automation (GoHighLevel, HubSpot, Zoho, Zapier/Make/n8n),
+      QA automation, and full-stack development.
     </p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="mailto:kraynguyen1@gmail.com">Get in touch</a>
-      <a class="btn btn-secondary" href="#work">See the flagship projects</a>
-      <a class="btn btn-secondary" href="https://github.com/krayn1" target="_blank" rel="noopener">GitHub ↗</a>
-    </div>
-    <div class="stat-strip">
-      <div class="stat"><div class="num">6</div><div class="label">real bugs caught before shipping, across 2 builds</div></div>
-      <div class="stat"><div class="num">3</div><div class="label">CRM platforms unified into one automation suite</div></div>
-      <div class="stat"><div class="num">100%</div><div class="label">CI pass rate — regression suite runs on every push</div></div>
+      <a class="btn btn-primary" href="mailto:kraynguyen1@gmail.com">Email me</a>
+      <a class="btn btn-secondary" href="#work">See my work</a>
+      <a class="btn btn-secondary" href="https://github.com/krayn1" target="_blank" rel="noopener">GitHub</a>
     </div>
   </div>
 </header>
 
 <section id="services">
   <div class="wrap">
-    <div class="eyebrow">What I do</div>
-    <h2 class="reveal">Three ways I plug into your team</h2>
-    <p class="section-sub reveal">Pick the depth you need — from wiring up a CRM to shipping and testing the whole feature.</p>
+    <h2>What I do</h2>
     <div class="services">
-      <div class="service reveal">
-        <div class="icon">⚙</div>
-        <h3>CRM &amp; Business-Systems Automation</h3>
-        <p>Setting up and automating GoHighLevel, HubSpot, Zoho, and similar platforms via Zapier/Make/n8n — pipelines, workflows, and integrations that don't quietly break under real usage.</p>
-        <div class="rate">Typical range: $40–70/hr</div>
+      <div class="service">
+        <h3>CRM & business-systems automation</h3>
+        <p>Setting up and automating GoHighLevel, HubSpot, Zoho, and similar tools, usually through Zapier, Make, or n8n. Pipelines that keep working once real customers start using them, not just in the demo.</p>
+        <div class="rate">$40–70/hr</div>
       </div>
-      <div class="service reveal">
-        <div class="icon">✓</div>
-        <h3>Business &amp; QA Analysis</h3>
-        <p>Requirements, test plans, acceptance criteria, and UAT coordination — translating what a business needs into something a dev team can actually build and verify.</p>
-        <div class="rate">Typical range: $45–90/hr</div>
+      <div class="service">
+        <h3>Business & QA analysis</h3>
+        <p>Requirements, test plans, acceptance criteria, UAT coordination. Turning what a business needs into something a dev team can actually build and verify against.</p>
+        <div class="rate">$45–90/hr</div>
       </div>
-      <div class="service reveal">
-        <div class="icon">▶</div>
-        <h3>Full-Stack &amp; Test Automation</h3>
-        <p>End-to-end feature builds with real regression coverage — I can build it myself, add automated tests to what you already have, or both.</p>
-        <div class="rate">Typical range: $45–75/hr</div>
+      <div class="service">
+        <h3>Full-stack & test automation</h3>
+        <p>End-to-end feature work with real test coverage behind it. I can build the feature, add automated tests to something that already exists, or both.</p>
+        <div class="rate">$45–75/hr</div>
       </div>
     </div>
   </div>
@@ -254,67 +147,49 @@
 
 <section id="work">
   <div class="wrap">
-    <div class="eyebrow">Proof of work</div>
-    <h2 class="reveal">Flagship projects — technical depth, when it's needed</h2>
-    <p class="section-sub reveal">Two full builds, each shipped with a real regression suite that caught real bugs before they reached a customer. Not toy demos — the git history shows the red → green journey.</p>
+    <h2>Projects</h2>
+    <p class="section-sub">Two things I've built end-to-end, including the test suite that found real bugs in each before I fixed them.</p>
 
-    <div class="project-grid">
-      <div class="project-card leadflow reveal">
-        <div class="accent-bar"></div>
-        <h3>LeadFlow</h3>
-        <div class="tagline">Multi-CRM lead routing, dedup &amp; follow-up automation across GoHighLevel, HubSpot, and Zoho — orchestrated with n8n.</div>
-        <p class="project-intro">
-          Built to show what happens when agencies run leads through more
-          than one CRM: duplicate contacts, silently mis-scored leads, and
-          follow-ups that vanish with no trace. A Playwright API
-          regression suite catches all three before they cost pipeline.
-        </p>
-        <div class="impact-grid">
-          <div class="impact"><div class="num">3 bugs</div><div class="label">dedup race, scoring, follow-up retry</div></div>
-          <div class="impact"><div class="num">~10 hrs/mo</div><div class="label">rep time saved by closing the dedup gap</div></div>
-          <div class="impact"><div class="num">3 CRMs</div><div class="label">GoHighLevel, HubSpot, Zoho — one engine</div></div>
-        </div>
-        <p class="note-line">Full ROI write-up in <code>CASE_STUDY.md</code>, with the git history showing tests red against the original automation, then green after the fix.</p>
-        <div class="tag-row">
-          <span class="tag">n8n</span>
-          <span class="tag">Playwright</span>
-          <span class="tag">TypeScript</span>
-          <span class="tag">Node.js / Express</span>
-          <span class="tag">GitHub Actions CI</span>
-        </div>
-        <div class="links">
-          <a href="https://github.com/krayn1/leadflow-automation-suite" target="_blank" rel="noopener">View on GitHub →</a>
-          <a href="https://github.com/krayn1/leadflow-automation-suite/blob/main/CASE_STUDY.md" target="_blank" rel="noopener">Read the case study →</a>
-        </div>
+    <div class="project">
+      <h3>LeadFlow</h3>
+      <div class="tagline">Multi-CRM lead routing and follow-up automation (GoHighLevel, HubSpot, Zoho), orchestrated with n8n.</div>
+      <p>
+        Built this to show what actually goes wrong when an agency runs leads through more than one CRM. Wrote a Playwright suite for it that caught:
+      </p>
+      <ul>
+        <li>A duplicate-contact race condition between near-simultaneous submissions</li>
+        <li>A lead-scoring bug caused by inconsistent field casing across forms</li>
+        <li>Follow-up sends that failed silently with no retry</li>
+      </ul>
+      <p>The case study walks through what each one would have cost a client if it had shipped.</p>
+      <div class="tag-row">
+        <span class="tag">n8n</span>
+        <span class="tag">Node / Express</span>
+        <span class="tag">Playwright</span>
+        <span class="tag">TypeScript</span>
+        <span class="tag">GitHub Actions</span>
       </div>
+      <div class="links">
+        <a href="https://github.com/krayn1/leadflow-automation-suite" target="_blank" rel="noopener">View on GitHub</a>
+        <a href="https://github.com/krayn1/leadflow-automation-suite/blob/main/CASE_STUDY.md" target="_blank" rel="noopener">Read the case study</a>
+      </div>
+    </div>
 
-      <div class="project-card invoiceflow reveal">
-        <div class="accent-bar"></div>
-        <h3>InvoiceFlow</h3>
-        <div class="tagline">A B2B subscription-billing platform, built end-to-end, with a real Playwright/TypeScript E2E + API suite.</div>
-        <p class="project-intro">
-          Here to prove I can go deeper than configuration when a project
-          calls for it — not my day-to-day pitch, but evidence the QA
-          instinct behind everything else on this page is real and
-          battle-tested against actual billing logic.
-        </p>
-        <div class="impact-grid">
-          <div class="impact"><div class="num">3 bugs</div><div class="label">proration, tax, duplicate invoicing</div></div>
-          <div class="impact"><div class="num">9.6%</div><div class="label">tax overcharge caught before a customer saw it</div></div>
-          <div class="impact"><div class="num">3 browsers</div><div class="label">Chromium, Firefox, WebKit — CI on every push</div></div>
-        </div>
-        <p class="note-line">The git history shows the actual workflow: app scaffolded, suite added (red against real bugs), then the app fixed (green). Full write-up in <code>BUGS_FOUND.md</code>.</p>
-        <div class="tag-row">
-          <span class="tag">Playwright</span>
-          <span class="tag">TypeScript</span>
-          <span class="tag">Node.js / Express</span>
-          <span class="tag">GitHub Actions CI</span>
-          <span class="tag">API Testing</span>
-        </div>
-        <div class="links">
-          <a href="https://github.com/krayn1/invoiceflow-qa-showcase" target="_blank" rel="noopener">View on GitHub →</a>
-          <a href="https://github.com/krayn1/invoiceflow-qa-showcase/blob/main/BUGS_FOUND.md" target="_blank" rel="noopener">Read the bug report →</a>
-        </div>
+    <div class="project">
+      <h3>InvoiceFlow</h3>
+      <div class="tagline">A B2B billing app plus a Playwright E2E/API suite.</div>
+      <p>
+        This one's here to show I can go deeper than configuration work when it's needed. The suite caught a proration bug, a tax calculation on the wrong base, and a duplicate invoice from a double-click — all before they shipped, all documented with dollar impact in the bug report.
+      </p>
+      <div class="tag-row">
+        <span class="tag">Playwright</span>
+        <span class="tag">TypeScript</span>
+        <span class="tag">Node / Express</span>
+        <span class="tag">GitHub Actions</span>
+      </div>
+      <div class="links">
+        <a href="https://github.com/krayn1/invoiceflow-qa-showcase" target="_blank" rel="noopener">View on GitHub</a>
+        <a href="https://github.com/krayn1/invoiceflow-qa-showcase/blob/main/BUGS_FOUND.md" target="_blank" rel="noopener">Read the bug report</a>
       </div>
     </div>
   </div>
@@ -322,131 +197,62 @@
 
 <section id="experience">
   <div class="wrap">
-    <div class="eyebrow">Background</div>
-    <h2 class="reveal">From shipping code to breaking it on purpose</h2>
-    <p class="section-sub reveal">Four years as a software engineer, then a deliberate move into QA/SDET and business analytics — because knowing how something is built is what makes you good at finding where it fails.</p>
-
+    <h2>Experience</h2>
     <div class="timeline">
-      <div class="tl-item current reveal">
-        <div class="tl-when">2026 — Present</div>
-        <div class="tl-role">QA Engineer, Business Analytics <span class="co">— High-growth fintech company</span></div>
-        <div class="tl-detail">Requirements, UAT, and QA process for fintech products, with a business-analytics lens on what a bug actually costs.</div>
+      <div class="tl-item">
+        <div class="tl-when">2026 – present</div>
+        <div class="tl-role">QA Engineer, Business Analytics <span class="co">— fintech company</span></div>
+        <div class="tl-detail">Requirements, UAT, and QA process, with a business-analytics lens on what a bug actually costs.</div>
       </div>
-      <div class="tl-item reveal">
-        <div class="tl-when">2025 — 2026</div>
+      <div class="tl-item">
+        <div class="tl-when">2025 – 2026</div>
         <div class="tl-role">SDET <span class="co">— Paycom</span></div>
-        <div class="tl-detail">Selenium, C#, Page Object Model — automated regression coverage for a large-scale HR/payroll platform.</div>
+        <div class="tl-detail">Selenium, C#, Page Object Model. Regression coverage for a large-scale HR/payroll platform.</div>
       </div>
-      <div class="tl-item reveal">
-        <div class="tl-when">2022 — 2024</div>
+      <div class="tl-item">
+        <div class="tl-when">2022 – 2024</div>
         <div class="tl-role">Software Engineer <span class="co">— Allstate</span></div>
-        <div class="tl-detail">Java, Spring Boot, React, JavaScript — full-stack feature development on production insurance systems.</div>
+        <div class="tl-detail">Java, Spring Boot, React, JavaScript. Full-stack feature work on production insurance systems.</div>
       </div>
-      <div class="tl-item reveal">
+      <div class="tl-item">
         <div class="tl-when">2022</div>
         <div class="tl-role">B.S. Computer Science <span class="co">— University of Washington</span></div>
-        <div class="tl-detail">&nbsp;</div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="about" id="about">
+<section id="about" style="border-bottom: none;">
   <div class="wrap about-grid">
     <div>
-      <div class="eyebrow">About</div>
-      <h2 class="reveal">Why the QA + dev combination matters</h2>
-      <p class="reveal">
-        I'm a QA engineer with a full-stack development background,
-        currently working in fintech business analytics. My edge isn't
-        being the deepest coder in the room — it's understanding how a
-        business process actually works, spotting where it'll break, and
-        knowing enough on the technical side to fix it or build around it.
+      <h2>About</h2>
+      <p>
+        I'm a QA engineer with a full-stack background, currently doing
+        QA and business analytics at a fintech company. I spent two
+        years as a software engineer before this, so I tend to read a
+        bug report or a requirements doc a little differently than
+        someone who's only ever tested — I know what it looks like from
+        the other side too.
       </p>
-      <p class="reveal">
-        Outside of my day job, I take on freelance and contract work
-        helping small businesses and agencies get their CRM/systems
-        actually working, tighten up their QA and requirements process,
-        or add real test coverage to something that needs it — see the
-        two flagship projects above for what that looks like end to end.
+      <p>
+        Outside the day job I take on freelance and contract work — CRM
+        setups, QA process, test coverage. The two projects above are
+        what that looks like when I have room to do it end to end.
       </p>
     </div>
-    <div class="reveal">
-      <div class="stack-group">
-        <h4>CRM &amp; Automation Platforms</h4>
-        <div class="stack-grid">
-          <span class="stack-tag">GoHighLevel</span>
-          <span class="stack-tag">HubSpot</span>
-          <span class="stack-tag">Zoho CRM</span>
-          <span class="stack-tag">Zapier</span>
-          <span class="stack-tag">Make</span>
-          <span class="stack-tag">n8n</span>
-        </div>
-      </div>
-      <div class="stack-group">
-        <h4>Testing &amp; QA</h4>
-        <div class="stack-grid">
-          <span class="stack-tag">Playwright</span>
-          <span class="stack-tag">Selenium</span>
-          <span class="stack-tag">API Testing</span>
-          <span class="stack-tag">Page Object Model</span>
-          <span class="stack-tag">Requirements &amp; UAT</span>
-        </div>
-      </div>
-      <div class="stack-group">
-        <h4>Development</h4>
-        <div class="stack-grid">
-          <span class="stack-tag">Java</span>
-          <span class="stack-tag">Spring Boot</span>
-          <span class="stack-tag">C#</span>
-          <span class="stack-tag">React</span>
-          <span class="stack-tag">JavaScript</span>
-          <span class="stack-tag">Node.js</span>
-          <span class="stack-tag">REST APIs</span>
-          <span class="stack-tag">GitHub Actions</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section style="border-bottom: none; padding-bottom: 96px;">
-  <div class="wrap">
-    <div class="cta-band reveal">
-      <h2>Let's build something that holds up.</h2>
-      <p>Whether it's wiring up a CRM automation, tightening your QA process, or shipping a fully-tested feature — I'd like to hear about it.</p>
-      <div class="cta-row" style="justify-content: center; margin-bottom: 0;">
-        <a class="btn btn-primary" href="mailto:kraynguyen1@gmail.com">kraynguyen1@gmail.com</a>
-        <a class="btn btn-secondary" href="https://github.com/krayn1" target="_blank" rel="noopener">GitHub ↗</a>
-      </div>
+    <div>
+      <div class="stack-group"><b>CRM & automation</b><span>GoHighLevel, HubSpot, Zoho CRM, Zapier, Make, n8n</span></div>
+      <div class="stack-group"><b>Testing</b><span>Playwright, Selenium, API testing, Page Object Model, requirements & UAT</span></div>
+      <div class="stack-group"><b>Development</b><span>Java, Spring Boot, C#, React, JavaScript, Node.js, REST APIs, GitHub Actions</span></div>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <p>© 2026 Kray Nguyen · Seattle, WA · Open to freelance &amp; contract work</p>
+    <p>Open to freelance &amp; contract work. <a href="mailto:kraynguyen1@gmail.com">kraynguyen1@gmail.com</a> · Seattle, WA</p>
   </div>
 </footer>
-
-<script>
-  var observer = new IntersectionObserver(function(entries) {
-    entries.forEach(function(entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('in');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.12 });
-
-  document.querySelectorAll('.reveal').forEach(function(el) {
-    observer.observe(el);
-  });
-
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.querySelectorAll('.reveal').forEach(function(el) { el.classList.add('in'); });
-  }
-</script>
 
 </body>
 </html>
